@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(250, 111, 72);
+    border: 4px solid black;
+   
+    
+}
+h1{
+    color: darkblue;
+    font-size: 20px;
+}
+#bglime{
+    background-color: limegreen;
+    color: blue;
+}
+span{
+    color: red;
+}
+h4{
+    color: darkblue;
+
+
+}
+p{
+    color: white;
+}
+#para{
+    color: rgb(41, 213, 41);
+}
+h{
+    color: black;
+}
+.highlight{
+    color: black;
+    font-size: 25px;
+}
+ul{
+
+    color: white;
+}
+ul li:nth-child(1) a {
+    background-color: rgb(196, 223, 19);
+    /* color: white; */
+}
+
+ul li:nth-child(2) a {
+    background-color: rgb(41, 8, 227);
+    /* color: white; */
+}
+
+ol li:nth-child(2) {
+    color: blue ;
+}
+
+ol li:nth-child(3) {
+    color: red;
+}
